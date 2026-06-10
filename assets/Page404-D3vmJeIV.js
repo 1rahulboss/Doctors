@@ -1,1 +1,0 @@
-import{b as e,t}from"./index-BGDKnUvm.js";e();var n=t(),r=()=>(0,n.jsx)(n.Fragment,{children:(0,n.jsx)(`div`,{className:theme?`w-full min-h-screen bg-black text-white`:`w-full min-h-screen bg-white text-black`,children:(0,n.jsx)(`h1`,{children:`404`})})});export{r as default};
