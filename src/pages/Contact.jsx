@@ -61,7 +61,7 @@ const Contact = ({ theme }) => {
                       theme ? "text-gray-300" : "text-gray-600"
                     }`}
                   >
-                    support@doctorsapp.com
+                    1rahulhalder2026@gmail.com
                   </p>
                 </div>
               </div>
@@ -77,7 +77,7 @@ const Contact = ({ theme }) => {
                       theme ? "text-gray-300" : "text-gray-600"
                     }`}
                   >
-                    +880 1234 567890
+                    +880 1600 944493
                   </p>
                 </div>
               </div>
